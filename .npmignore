@@ -1,0 +1,15 @@
+src/
+tests/
+examples/
+*.test.ts
+*.spec.ts
+tsconfig.json
+tsup.config.ts
+jest.config.js
+.eslintrc.js
+.prettierrc
+.github/
+.vscode/
+*.log
+.DS_Store
+
